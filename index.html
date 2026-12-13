@@ -53,8 +53,8 @@ a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;justif
 document.getElementById('leadForm').addEventListener('submit',function(e){
  e.preventDefault();
  const status=document.getElementById('status');
- status.textContent='Your checklist is ready. Your details have not been sent or stored by this demo page.';
- const a=document.createElement('a');a.href='production-delay-prevention-checklist.pdf';a.download='production-delay-prevention-checklist.pdf';document.body.appendChild(a);a.click();a.remove();
+ status.textContent='Your checklist is ready. Your details have not been sent or stored by this demo page. Open the printable checklist in a new tab.';
+ const a=document.createElement('a');a.href='checklist.html';a.target='_blank';document.body.appendChild(a);a.click();a.remove();
 });
 </script>
 </body></html>
