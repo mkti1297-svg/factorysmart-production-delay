@@ -15,3 +15,5 @@ https://mkti1297-svg.github.io/factorysmart-production-delay/
 
 
 Deployment workflow added in `.github/workflows/pages.yml`.
+
+Deployment retried with automatic Pages enablement.
