@@ -12,3 +12,6 @@ The demo form validates in the browser and downloads the checklist; it does **no
 ## Enable GitHub Pages
 In repository **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then Save. The site URL will be:
 https://mkti1297-svg.github.io/factorysmart-production-delay/
+
+
+Deployment workflow added in `.github/workflows/pages.yml`.
